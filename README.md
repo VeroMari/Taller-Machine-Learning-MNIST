@@ -1,1 +1,2 @@
-README.md
+# Taller Machine Learning MNIST
+Repositorio inicial
